@@ -1,11 +1,14 @@
 {
-  "gerado_em": "2026-11-28",
+  "gerado_em": "2026-11-30",
   "melhores_posts": [
+    "Auxílio-acidente: você conhece?",
     "Quanto tempo o cartório tem para registrar?",
-    "MEI: o limite vai subir",
+    "Testamento: um gesto de cuidado com quem fica"
+  ],
+  "piores_posts": [
+    "Vendeu um imóvel? O IR pode ser isento",
     "MEI com dívida? A nova lei perdoa débitos"
   ],
-  "piores_posts": [],
   "melhor_area": "Direito Imobiliário",
-  "melhor_formato": "reel"
+  "melhor_formato": "carrossel"
 }
