@@ -1,11 +1,14 @@
 {
-  "gerado_em": "2026-12-26",
+  "gerado_em": "2026-12-30",
   "melhores_posts": [
-    "Dá para vender um imóvel de herança?",
-    "Vai dar um imóvel de presente?",
-    "Imóvel na temporada: 3 regras da lei"
+    "Imóvel na empresa: o STF decidiu sobre o ITBI",
+    "Mora na laje? Ela pode ter matrícula própria",
+    "Vai dar um imóvel de presente?"
   ],
-  "piores_posts": [],
-  "melhor_area": "Direito Imobiliário",
+  "piores_posts": [
+    "Imóvel na temporada: 3 regras da lei",
+    "O INSS negou o seu pedido?"
+  ],
+  "melhor_area": "Direito Empresarial",
   "melhor_formato": "carrossel"
 }
